@@ -1,16 +1,29 @@
 ## Hi there 👋
+# Hi, I'm Jai Aniruddh! 👋
 
-<!--
-**jaianiruddhj25-a11y/jaianiruddhj25-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 B.Tech Artificial Intelligence and Data Science
+- 🏫 Saveetha Engineering College
+- 💻 Interested in Python Programming and AI
+- 🚀 Passionate about Technology and Innovation
+- 🌱 Currently learning Python and Web Development
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- HTML & CSS
+- Artificial Intelligence
+- Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Interests
+- Programming
+- Emerging Technologies
+- Building Innovative Projects
+- Learning New Skills
+
+## Goals
+To become a skilled AI professional 
+and develop innovative solutions 
+that solve real-world problems.
+
+---
+Thank you for visiting my profile! 😊
