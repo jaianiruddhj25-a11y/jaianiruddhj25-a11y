@@ -1,29 +1,9 @@
-## Hi there 👋
-# Hi, I'm Jai Aniruddh! 👋
+I am Jai Aniruddh J, a first-year student pursuing Artificial Intelligence and Data Science (AI&DS).
 
-## About Me
-- 🎓 B.Tech Artificial Intelligence and Data Science
-- 🏫 Saveetha Engineering College
-- 💻 Interested in Python Programming and AI
-- 🚀 Passionate about Technology and Innovation
-- 🌱 Currently learning Python and Web Development
+I am passionate about technology, innovation, and exploring how Artificial Intelligence and Data Science can solve real-world problems. I am continuously learning new concepts, improving my technical skills, and developing my knowledge in programming and emerging technologies.
 
-## Skills
-- Python
-- HTML & CSS
-- Artificial Intelligence
-- Data Science
+I enjoy participating in academic activities, collaborating with others, and working on innovative projects that help me gain practical experience.
 
-## My Interests
-- Programming
-- Emerging Technologies
-- Building Innovative Projects
-- Learning New Skills
+My goal is to become a skilled technology professional, contribute to meaningful projects, and continuously grow in the field of Artificial Intelligence and Data Science.
 
-## Goals
-To become a skilled AI professional 
-and develop innovative solutions 
-that solve real-world problems.
-
----
-Thank you for visiting my profile! 😊
+Always Learning | Exploring Technology | Building the Future
